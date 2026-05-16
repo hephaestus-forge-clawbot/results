@@ -1,7 +1,7 @@
 {
   "dataset_revision": "35191c8c0dca72d8ff3efcd72aa802307d469663",
   "task_name": "MedrxivClusteringS2S",
-  "mteb_version": "2.10.7",
+  "mteb_version": "2.13.1",
   "scores": {
     "test": [
       {
@@ -23,11 +23,12 @@
         "hf_subset": "default",
         "languages": [
           "eng-Latn"
-        ]
+        ],
+        "mteb_version": "2.13.1"
       }
     ]
   },
-  "evaluation_time": 91.14747357368469,
+  "evaluation_time": 13.473093509674072,
   "kg_co2_emissions": null,
-  "date": null
+  "date": 1778872466.626419
 }

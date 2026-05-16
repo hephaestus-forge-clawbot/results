@@ -1,7 +1,7 @@
 {
   "dataset_revision": "385e3cb46b4cfa89021f56c4380204149d0efe33",
   "task_name": "RedditClusteringP2P",
-  "mteb_version": "2.10.7",
+  "mteb_version": "2.13.1",
   "scores": {
     "test": [
       {
@@ -23,11 +23,12 @@
         "hf_subset": "default",
         "languages": [
           "eng-Latn"
-        ]
+        ],
+        "mteb_version": "2.13.1"
       }
     ]
   },
-  "evaluation_time": 1171.3543558120728,
+  "evaluation_time": 894.1662127971649,
   "kg_co2_emissions": null,
-  "date": null
+  "date": 1778884711.238239
 }

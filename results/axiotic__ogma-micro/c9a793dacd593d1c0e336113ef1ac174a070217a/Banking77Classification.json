@@ -1,7 +1,7 @@
 {
   "dataset_revision": "0fd18e25b25c072e09e0d92ab615fda904d66300",
   "task_name": "Banking77Classification",
-  "mteb_version": "2.10.12",
+  "mteb_version": "2.13.1",
   "scores": {
     "test": [
       {
@@ -130,11 +130,12 @@
         "hf_subset": "default",
         "languages": [
           "eng-Latn"
-        ]
+        ],
+        "mteb_version": "2.13.1"
       }
     ]
   },
-  "evaluation_time": 24.914488792419434,
+  "evaluation_time": 16.3666090965271,
   "kg_co2_emissions": null,
-  "date": null
+  "date": 1778795808.871727
 }

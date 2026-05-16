@@ -1,7 +1,7 @@
 {
   "dataset_revision": "258694dd0231531bc1fd9de6ceb52a0853c6d908",
   "task_name": "BiorxivClusteringS2S",
-  "mteb_version": "2.10.7",
+  "mteb_version": "2.13.1",
   "scores": {
     "test": [
       {
@@ -23,11 +23,12 @@
         "hf_subset": "default",
         "languages": [
           "eng-Latn"
-        ]
+        ],
+        "mteb_version": "2.13.1"
       }
     ]
   },
-  "evaluation_time": 181.23420882225037,
+  "evaluation_time": 25.140047788619995,
   "kg_co2_emissions": null,
-  "date": null
+  "date": 1778838236.1678
 }

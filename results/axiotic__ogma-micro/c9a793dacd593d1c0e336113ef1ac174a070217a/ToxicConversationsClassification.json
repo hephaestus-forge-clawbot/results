@@ -1,7 +1,7 @@
 {
   "dataset_revision": "edfaf9da55d3dd50d43143d90c1ac476895ae6de",
   "task_name": "ToxicConversationsClassification",
-  "mteb_version": "2.10.12",
+  "mteb_version": "2.13.1",
   "scores": {
     "test": [
       {
@@ -130,11 +130,12 @@
         "hf_subset": "default",
         "languages": [
           "eng-Latn"
-        ]
+        ],
+        "mteb_version": "2.13.1"
       }
     ]
   },
-  "evaluation_time": 45.96250915527344,
+  "evaluation_time": 42.4583261013031,
   "kg_co2_emissions": null,
-  "date": null
+  "date": 1778831169.694055
 }

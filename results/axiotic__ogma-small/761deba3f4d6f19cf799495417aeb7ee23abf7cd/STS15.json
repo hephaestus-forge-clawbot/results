@@ -1,7 +1,7 @@
 {
   "dataset_revision": "ae752c7c21bf194d8b67fd573edf7ae58183cbe3",
   "task_name": "STS15",
-  "mteb_version": "2.10.7",
+  "mteb_version": "2.13.1",
   "scores": {
     "test": [
       {
@@ -17,11 +17,12 @@
         "hf_subset": "default",
         "languages": [
           "eng-Latn"
-        ]
+        ],
+        "mteb_version": "2.13.1"
       }
     ]
   },
-  "evaluation_time": 14.919690370559692,
+  "evaluation_time": 1.2809569835662842,
   "kg_co2_emissions": null,
-  "date": null
+  "date": 1778884781.213594
 }

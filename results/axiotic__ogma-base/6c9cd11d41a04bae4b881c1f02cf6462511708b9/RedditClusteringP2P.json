@@ -1,33 +1,34 @@
 {
   "dataset_revision": "385e3cb46b4cfa89021f56c4380204149d0efe33",
   "task_name": "RedditClusteringP2P",
-  "mteb_version": "2.10.7",
+  "mteb_version": "2.13.1",
   "scores": {
     "test": [
       {
-        "v_measure": 0.536719,
-        "v_measure_std": 0.126482,
+        "v_measure": 0.540235,
+        "v_measure_std": 0.127846,
         "v_measures": [
-          0.596887,
-          0.575148,
-          0.597842,
-          0.330692,
-          0.596723,
-          0.516706,
-          0.260615,
-          0.633268,
-          0.599114,
-          0.660194
+          0.594254,
+          0.574131,
+          0.62412,
+          0.329634,
+          0.593562,
+          0.530359,
+          0.260895,
+          0.637034,
+          0.598974,
+          0.659389
         ],
-        "main_score": 0.536719,
+        "main_score": 0.540235,
         "hf_subset": "default",
         "languages": [
           "eng-Latn"
-        ]
+        ],
+        "mteb_version": "2.13.1"
       }
     ]
   },
-  "evaluation_time": 2869.025946855545,
+  "evaluation_time": 1104.0987434387207,
   "kg_co2_emissions": null,
-  "date": null
+  "date": 1778893079.493518
 }

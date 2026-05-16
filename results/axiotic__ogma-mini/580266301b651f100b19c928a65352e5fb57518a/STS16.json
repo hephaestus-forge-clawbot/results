@@ -1,27 +1,28 @@
 {
   "dataset_revision": "4d8694f8f0e0100860b497b999b3dbed754a0513",
   "task_name": "STS16",
-  "mteb_version": "2.10.7",
+  "mteb_version": "2.13.1",
   "scores": {
     "test": [
       {
-        "pearson": 0.773332,
-        "spearman": 0.790417,
-        "cosine_pearson": 0.773332,
-        "cosine_spearman": 0.790417,
-        "manhattan_pearson": 0.78804,
-        "manhattan_spearman": 0.78988,
-        "euclidean_pearson": 0.789114,
-        "euclidean_spearman": 0.790417,
-        "main_score": 0.790417,
+        "pearson": 0.773704,
+        "spearman": 0.790862,
+        "cosine_pearson": 0.773704,
+        "cosine_spearman": 0.790862,
+        "manhattan_pearson": 0.788438,
+        "manhattan_spearman": 0.790157,
+        "euclidean_pearson": 0.789571,
+        "euclidean_spearman": 0.790862,
+        "main_score": 0.790862,
         "hf_subset": "default",
         "languages": [
           "eng-Latn"
-        ]
+        ],
+        "mteb_version": "2.13.1"
       }
     ]
   },
-  "evaluation_time": 2.5475502014160156,
+  "evaluation_time": 0.8432669639587402,
   "kg_co2_emissions": null,
-  "date": null
+  "date": 1778876669.813986
 }

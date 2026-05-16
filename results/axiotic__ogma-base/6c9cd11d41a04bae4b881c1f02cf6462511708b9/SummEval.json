@@ -1,7 +1,7 @@
 {
   "dataset_revision": "cda12ad7615edc362dbf25a00fdd61d3b1eaf93c",
   "task_name": "SummEval",
-  "mteb_version": "2.10.7",
+  "mteb_version": "2.13.1",
   "scores": {
     "test": [
       {
@@ -15,11 +15,12 @@
         "hf_subset": "default",
         "languages": [
           "eng-Latn"
-        ]
+        ],
+        "mteb_version": "2.13.1"
       }
     ]
   },
-  "evaluation_time": 64.5638120174408,
+  "evaluation_time": 2.9772233963012695,
   "kg_co2_emissions": null,
-  "date": null
+  "date": 1778893825.784383
 }

@@ -1,33 +1,34 @@
 {
   "dataset_revision": "65b79d1d13f80053f67aca9498d9402c2d9f1f40",
   "task_name": "BiorxivClusteringP2P",
-  "mteb_version": "2.10.7",
+  "mteb_version": "2.13.1",
   "scores": {
     "test": [
       {
-        "v_measure": 0.301077,
-        "v_measure_std": 0.011567,
+        "v_measure": 0.303628,
+        "v_measure_std": 0.010324,
         "v_measures": [
-          0.30247,
-          0.302035,
-          0.307166,
-          0.29129,
-          0.298936,
-          0.312408,
-          0.275809,
-          0.312749,
-          0.292164,
-          0.315744
+          0.304389,
+          0.300206,
+          0.304877,
+          0.286524,
+          0.297504,
+          0.288546,
+          0.312603,
+          0.31743,
+          0.305787,
+          0.318418
         ],
-        "main_score": 0.301077,
+        "main_score": 0.303628,
         "hf_subset": "default",
         "languages": [
           "eng-Latn"
-        ]
+        ],
+        "mteb_version": "2.13.1"
       }
     ]
   },
-  "evaluation_time": 94.12546920776367,
+  "evaluation_time": 130.17853379249573,
   "kg_co2_emissions": null,
-  "date": null
+  "date": 1778837832.255482
 }

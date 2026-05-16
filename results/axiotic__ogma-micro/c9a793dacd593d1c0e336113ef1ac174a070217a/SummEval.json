@@ -1,25 +1,26 @@
 {
   "dataset_revision": "cda12ad7615edc362dbf25a00fdd61d3b1eaf93c",
   "task_name": "SummEval",
-  "mteb_version": "2.10.7",
+  "mteb_version": "2.13.1",
   "scores": {
     "test": [
       {
-        "pearson": 0.316554,
-        "spearman": 0.317666,
-        "cosine_spearman": 0.317666,
-        "cosine_pearson": 0.316554,
-        "dot_pearson": 0.316554,
-        "dot_spearman": 0.317666,
-        "main_score": 0.317666,
+        "pearson": 0.315294,
+        "spearman": 0.315962,
+        "cosine_spearman": 0.315962,
+        "cosine_pearson": 0.315294,
+        "dot_pearson": 0.315294,
+        "dot_spearman": 0.315962,
+        "main_score": 0.315962,
         "hf_subset": "default",
         "languages": [
           "eng-Latn"
-        ]
+        ],
+        "mteb_version": "2.13.1"
       }
     ]
   },
-  "evaluation_time": 4.593837738037109,
+  "evaluation_time": 2.269963026046753,
   "kg_co2_emissions": null,
-  "date": null
+  "date": 1778830222.371405
 }

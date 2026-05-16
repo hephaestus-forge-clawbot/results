@@ -1,7 +1,7 @@
 {
   "dataset_revision": "6cbc1f7b2bc0622f2e39d2c77fa502909748c259",
   "task_name": "StackExchangeClustering",
-  "mteb_version": "2.10.12",
+  "mteb_version": "2.13.1",
   "scores": {
     "test": [
       {
@@ -38,11 +38,12 @@
         "hf_subset": "default",
         "languages": [
           "eng-Latn"
-        ]
+        ],
+        "mteb_version": "2.13.1"
       }
     ]
   },
-  "evaluation_time": 394.14903259277344,
+  "evaluation_time": 75.12796807289124,
   "kg_co2_emissions": null,
-  "date": null
+  "date": 1778830075.586317
 }

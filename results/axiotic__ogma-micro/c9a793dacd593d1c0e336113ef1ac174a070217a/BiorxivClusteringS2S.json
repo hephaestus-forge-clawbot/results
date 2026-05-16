@@ -1,15 +1,15 @@
 {
   "dataset_revision": "258694dd0231531bc1fd9de6ceb52a0853c6d908",
   "task_name": "BiorxivClusteringS2S",
-  "mteb_version": "2.10.12",
+  "mteb_version": "2.13.1",
   "scores": {
     "test": [
       {
-        "v_measure": 0.202003,
+        "v_measure": 0.201995,
         "v_measure_std": 0.005492,
         "v_measures": [
           0.197235,
-          0.202476,
+          0.202397,
           0.199225,
           0.196073,
           0.194072,
@@ -19,15 +19,16 @@
           0.20072,
           0.211096
         ],
-        "main_score": 0.202003,
+        "main_score": 0.201995,
         "hf_subset": "default",
         "languages": [
           "eng-Latn"
-        ]
+        ],
+        "mteb_version": "2.13.1"
       }
     ]
   },
-  "evaluation_time": 104.13116502761841,
+  "evaluation_time": 17.855883836746216,
   "kg_co2_emissions": null,
-  "date": null
+  "date": 1778795952.18264
 }

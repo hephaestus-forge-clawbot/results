@@ -1,33 +1,34 @@
 {
   "dataset_revision": "35191c8c0dca72d8ff3efcd72aa802307d469663",
   "task_name": "MedrxivClusteringS2S",
-  "mteb_version": "2.10.7",
+  "mteb_version": "2.13.1",
   "scores": {
     "test": [
       {
-        "v_measure": 0.253509,
-        "v_measure_std": 0.012472,
+        "v_measure": 0.256533,
+        "v_measure_std": 0.014621,
         "v_measures": [
-          0.249246,
-          0.235379,
-          0.247575,
-          0.244391,
-          0.239675,
-          0.270499,
-          0.249992,
-          0.259221,
-          0.274573,
-          0.264539
+          0.235653,
+          0.244011,
+          0.246283,
+          0.245349,
+          0.246102,
+          0.275774,
+          0.255301,
+          0.279439,
+          0.271281,
+          0.266135
         ],
-        "main_score": 0.253509,
+        "main_score": 0.256533,
         "hf_subset": "default",
         "languages": [
           "eng-Latn"
-        ]
+        ],
+        "mteb_version": "2.13.1"
       }
     ]
   },
-  "evaluation_time": 39.75427198410034,
+  "evaluation_time": 10.693018674850464,
   "kg_co2_emissions": null,
-  "date": null
+  "date": 1778864820.382337
 }

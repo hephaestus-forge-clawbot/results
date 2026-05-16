@@ -1,0 +1,195 @@
+{
+  "dataset_revision": "faeb762787bd10488a50c8b5be4a3b82e411949c",
+  "task_name": "STS17",
+  "mteb_version": "2.13.1",
+  "scores": {
+    "test": [
+      {
+        "pearson": 0.095694,
+        "spearman": 0.110177,
+        "cosine_pearson": 0.095694,
+        "cosine_spearman": 0.112388,
+        "manhattan_pearson": 0.104588,
+        "manhattan_spearman": 0.11176,
+        "euclidean_pearson": 0.10438,
+        "euclidean_spearman": 0.110876,
+        "main_score": 0.112388,
+        "hf_subset": "ko-ko",
+        "languages": [
+          "kor-Hang"
+        ],
+        "mteb_version": "2.13.1"
+      },
+      {
+        "pearson": 0.108851,
+        "spearman": 0.175356,
+        "cosine_pearson": 0.108851,
+        "cosine_spearman": 0.172611,
+        "manhattan_pearson": 0.168645,
+        "manhattan_spearman": 0.168186,
+        "euclidean_pearson": 0.163072,
+        "euclidean_spearman": 0.173244,
+        "main_score": 0.172611,
+        "hf_subset": "ar-ar",
+        "languages": [
+          "ara-Arab"
+        ],
+        "mteb_version": "2.13.1"
+      },
+      {
+        "pearson": 0.063759,
+        "spearman": 0.040874,
+        "cosine_pearson": 0.063759,
+        "cosine_spearman": 0.040874,
+        "manhattan_pearson": 0.095206,
+        "manhattan_spearman": 0.070067,
+        "euclidean_pearson": 0.064352,
+        "euclidean_spearman": 0.040874,
+        "main_score": 0.040874,
+        "hf_subset": "en-ar",
+        "languages": [
+          "eng-Latn",
+          "ara-Arab"
+        ],
+        "mteb_version": "2.13.1"
+      },
+      {
+        "pearson": 0.417251,
+        "spearman": 0.415651,
+        "cosine_pearson": 0.417251,
+        "cosine_spearman": 0.415651,
+        "manhattan_pearson": 0.405816,
+        "manhattan_spearman": 0.409441,
+        "euclidean_pearson": 0.410315,
+        "euclidean_spearman": 0.415651,
+        "main_score": 0.415651,
+        "hf_subset": "en-de",
+        "languages": [
+          "eng-Latn",
+          "deu-Latn"
+        ],
+        "mteb_version": "2.13.1"
+      },
+      {
+        "pearson": 0.851532,
+        "spearman": 0.862844,
+        "cosine_pearson": 0.851532,
+        "cosine_spearman": 0.862844,
+        "manhattan_pearson": 0.867821,
+        "manhattan_spearman": 0.859961,
+        "euclidean_pearson": 0.869765,
+        "euclidean_spearman": 0.862844,
+        "main_score": 0.862844,
+        "hf_subset": "en-en",
+        "languages": [
+          "eng-Latn"
+        ],
+        "mteb_version": "2.13.1"
+      },
+      {
+        "pearson": 0.104533,
+        "spearman": 0.053524,
+        "cosine_pearson": 0.104533,
+        "cosine_spearman": 0.053524,
+        "manhattan_pearson": 0.12116,
+        "manhattan_spearman": 0.088296,
+        "euclidean_pearson": 0.107617,
+        "euclidean_spearman": 0.053524,
+        "main_score": 0.053524,
+        "hf_subset": "en-tr",
+        "languages": [
+          "eng-Latn",
+          "tur-Latn"
+        ],
+        "mteb_version": "2.13.1"
+      },
+      {
+        "pearson": 0.32303,
+        "spearman": 0.386992,
+        "cosine_pearson": 0.32303,
+        "cosine_spearman": 0.386992,
+        "manhattan_pearson": 0.312777,
+        "manhattan_spearman": 0.377263,
+        "euclidean_pearson": 0.309907,
+        "euclidean_spearman": 0.386992,
+        "main_score": 0.386992,
+        "hf_subset": "es-en",
+        "languages": [
+          "spa-Latn",
+          "eng-Latn"
+        ],
+        "mteb_version": "2.13.1"
+      },
+      {
+        "pearson": 0.704854,
+        "spearman": 0.70158,
+        "cosine_pearson": 0.704854,
+        "cosine_spearman": 0.701582,
+        "manhattan_pearson": 0.735648,
+        "manhattan_spearman": 0.699115,
+        "euclidean_pearson": 0.737039,
+        "euclidean_spearman": 0.701589,
+        "main_score": 0.701582,
+        "hf_subset": "es-es",
+        "languages": [
+          "spa-Latn"
+        ],
+        "mteb_version": "2.13.1"
+      },
+      {
+        "pearson": 0.435796,
+        "spearman": 0.427311,
+        "cosine_pearson": 0.435796,
+        "cosine_spearman": 0.427311,
+        "manhattan_pearson": 0.439656,
+        "manhattan_spearman": 0.432849,
+        "euclidean_pearson": 0.436605,
+        "euclidean_spearman": 0.427311,
+        "main_score": 0.427311,
+        "hf_subset": "fr-en",
+        "languages": [
+          "fra-Latn",
+          "eng-Latn"
+        ],
+        "mteb_version": "2.13.1"
+      },
+      {
+        "pearson": 0.354235,
+        "spearman": 0.326794,
+        "cosine_pearson": 0.354235,
+        "cosine_spearman": 0.326794,
+        "manhattan_pearson": 0.372589,
+        "manhattan_spearman": 0.351487,
+        "euclidean_pearson": 0.353471,
+        "euclidean_spearman": 0.326794,
+        "main_score": 0.326794,
+        "hf_subset": "it-en",
+        "languages": [
+          "ita-Latn",
+          "eng-Latn"
+        ],
+        "mteb_version": "2.13.1"
+      },
+      {
+        "pearson": 0.37104,
+        "spearman": 0.32882,
+        "cosine_pearson": 0.37104,
+        "cosine_spearman": 0.32882,
+        "manhattan_pearson": 0.373442,
+        "manhattan_spearman": 0.331387,
+        "euclidean_pearson": 0.377279,
+        "euclidean_spearman": 0.32882,
+        "main_score": 0.32882,
+        "hf_subset": "nl-en",
+        "languages": [
+          "nld-Latn",
+          "eng-Latn"
+        ],
+        "mteb_version": "2.13.1"
+      }
+    ]
+  },
+  "evaluation_time": 2.47525691986084,
+  "kg_co2_emissions": null,
+  "date": 1778884786.372019
+}

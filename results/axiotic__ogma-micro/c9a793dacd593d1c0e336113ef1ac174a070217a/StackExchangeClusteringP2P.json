@@ -1,33 +1,34 @@
 {
   "dataset_revision": "815ca46b2622cec33ccafc3735d572c266efdb44",
   "task_name": "StackExchangeClusteringP2P",
-  "mteb_version": "2.10.12",
+  "mteb_version": "2.13.1",
   "scores": {
     "test": [
       {
-        "v_measure": 0.334373,
-        "v_measure_std": 0.014967,
+        "v_measure": 0.334186,
+        "v_measure_std": 0.015064,
         "v_measures": [
-          0.321354,
-          0.325926,
-          0.319989,
-          0.317218,
-          0.316307,
+          0.321698,
+          0.323816,
+          0.320018,
+          0.317181,
+          0.316256,
           0.357438,
-          0.35301,
-          0.345185,
-          0.344908,
-          0.342394
+          0.352899,
+          0.34493,
+          0.344958,
+          0.342668
         ],
-        "main_score": 0.334373,
+        "main_score": 0.334186,
         "hf_subset": "default",
         "languages": [
           "eng-Latn"
-        ]
+        ],
+        "mteb_version": "2.13.1"
       }
     ]
   },
-  "evaluation_time": 94.7464029788971,
+  "evaluation_time": 107.95604395866394,
   "kg_co2_emissions": null,
-  "date": null
+  "date": 1778830188.260939
 }

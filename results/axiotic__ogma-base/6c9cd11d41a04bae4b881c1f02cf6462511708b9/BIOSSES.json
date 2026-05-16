@@ -1,7 +1,7 @@
 {
   "dataset_revision": "d3fb88f8f02e40887cd149695127462bbcf29b4a",
   "task_name": "BIOSSES",
-  "mteb_version": "2.10.7",
+  "mteb_version": "2.13.1",
   "scores": {
     "test": [
       {
@@ -17,11 +17,12 @@
         "hf_subset": "default",
         "languages": [
           "eng-Latn"
-        ]
+        ],
+        "mteb_version": "2.13.1"
       }
     ]
   },
-  "evaluation_time": 5.795704126358032,
+  "evaluation_time": 0.13516640663146973,
   "kg_co2_emissions": null,
-  "date": null
+  "date": 1778838414.721643
 }

@@ -1,7 +1,7 @@
 {
   "dataset_revision": "3d86128a09e091d6018b6d26cad27f2739fc2db7",
   "task_name": "ImdbClassification",
-  "mteb_version": "2.10.12",
+  "mteb_version": "2.13.1",
   "scores": {
     "test": [
       {
@@ -18,15 +18,15 @@
             "ap_weighted": 0.664404
           },
           {
-            "accuracy": 0.6878,
-            "f1": 0.686915,
-            "f1_weighted": 0.686915,
-            "precision": 0.689947,
-            "precision_weighted": 0.689947,
-            "recall": 0.6878,
-            "recall_weighted": 0.6878,
-            "ap": 0.633365,
-            "ap_weighted": 0.633365
+            "accuracy": 0.68784,
+            "f1": 0.686954,
+            "f1_weighted": 0.686954,
+            "precision": 0.689991,
+            "precision_weighted": 0.689991,
+            "recall": 0.68784,
+            "recall_weighted": 0.68784,
+            "ap": 0.633405,
+            "ap_weighted": 0.633405
           },
           {
             "accuracy": 0.55628,
@@ -117,24 +117,25 @@
             "ap_weighted": 0.591048
           }
         ],
-        "accuracy": 0.652536,
-        "f1": 0.649746,
-        "f1_weighted": 0.649746,
-        "precision": 0.657263,
-        "precision_weighted": 0.657263,
-        "recall": 0.652536,
-        "recall_weighted": 0.652536,
-        "ap": 0.600701,
-        "ap_weighted": 0.600701,
-        "main_score": 0.652536,
+        "accuracy": 0.65254,
+        "f1": 0.64975,
+        "f1_weighted": 0.64975,
+        "precision": 0.657267,
+        "precision_weighted": 0.657267,
+        "recall": 0.65254,
+        "recall_weighted": 0.65254,
+        "ap": 0.600705,
+        "ap_weighted": 0.600705,
+        "main_score": 0.65254,
         "hf_subset": "default",
         "languages": [
           "eng-Latn"
-        ]
+        ],
+        "mteb_version": "2.13.1"
       }
     ]
   },
-  "evaluation_time": 162.55868816375732,
+  "evaluation_time": 168.04807448387146,
   "kg_co2_emissions": null,
-  "date": null
+  "date": 1778811419.709372
 }

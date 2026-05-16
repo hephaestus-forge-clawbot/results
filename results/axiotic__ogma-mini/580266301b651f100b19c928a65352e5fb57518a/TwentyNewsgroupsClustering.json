@@ -1,33 +1,34 @@
 {
   "dataset_revision": "6125ec4e24fa026cec8a478383ee943acfbd5449",
   "task_name": "TwentyNewsgroupsClustering",
-  "mteb_version": "2.10.7",
+  "mteb_version": "2.13.1",
   "scores": {
     "test": [
       {
-        "v_measure": 0.336383,
-        "v_measure_std": 0.015132,
+        "v_measure": 0.335376,
+        "v_measure_std": 0.019866,
         "v_measures": [
-          0.370258,
-          0.326243,
-          0.334449,
-          0.354332,
-          0.331017,
-          0.344422,
-          0.327609,
-          0.323137,
-          0.335113,
-          0.317252
+          0.385317,
+          0.346452,
+          0.330468,
+          0.333427,
+          0.333708,
+          0.301143,
+          0.333556,
+          0.325436,
+          0.33074,
+          0.333507
         ],
-        "main_score": 0.336383,
+        "main_score": 0.335376,
         "hf_subset": "default",
         "languages": [
           "eng-Latn"
-        ]
+        ],
+        "mteb_version": "2.13.1"
       }
     ]
   },
-  "evaluation_time": 61.74900984764099,
+  "evaluation_time": 15.256348133087158,
   "kg_co2_emissions": null,
-  "date": null
+  "date": 1778878573.336097
 }
